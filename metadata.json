@@ -1,0 +1,5 @@
+{
+  "name": "Gentleman Barbershop",
+  "description": "A real-time queue and reservation system for a premium barbershop.",
+  "requestFramePermissions": []
+}
